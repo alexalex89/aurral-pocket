@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.19.0](https://github.com/dylfrancis/aurral-pocket/compare/v0.18.3...v0.19.0) (2026-12-08)
+
+
+### Features
+
+* **player:** offer Opus as a transcoding format on iOS ([#553](https://github.com/dylfrancis/aurral-pocket/issues/553)) ([#596](https://github.com/dylfrancis/aurral-pocket/issues/596)) ([e525164](https://github.com/dylfrancis/aurral-pocket/commit/e5251649fc233ce56213d2c617226af0818d211e))
+* **player:** play on Google Cast devices ([#511](https://github.com/dylfrancis/aurral-pocket/issues/511)) ([#592](https://github.com/dylfrancis/aurral-pocket/issues/592)) ([1bf6b80](https://github.com/dylfrancis/aurral-pocket/commit/1bf6b80bfa8f1808f30426bc9ff4716a9d2fd00a))
+* **player:** turn Google Cast on only when asked ([#511](https://github.com/dylfrancis/aurral-pocket/issues/511)) ([#594](https://github.com/dylfrancis/aurral-pocket/issues/594)) ([92cfa04](https://github.com/dylfrancis/aurral-pocket/commit/92cfa0439453714f54d660bcd10ac1e7db5c9bb9))
+* **search:** choose which sections search shows and their order ([#529](https://github.com/dylfrancis/aurral-pocket/issues/529)) ([#595](https://github.com/dylfrancis/aurral-pocket/issues/595)) ([93554a5](https://github.com/dylfrancis/aurral-pocket/commit/93554a5d91d1fad07f7182ed471775b6cd8b67e8))
+
+
+### Bug Fixes
+
+* **android:** build expo-network from source ([f60f9fb](https://github.com/dylfrancis/aurral-pocket/commit/f60f9fbf698168d6322a69f2e65013eedb37bf21))
+* **player:** stream conversions from plain http servers on iOS ([#597](https://github.com/dylfrancis/aurral-pocket/issues/597)) ([2177b65](https://github.com/dylfrancis/aurral-pocket/commit/2177b6552fef8323c2acc4e4d0bc3856854da19b))
+
 ## [0.18.3](https://github.com/dylfrancis/aurral-pocket/compare/v0.18.2...v0.18.3) (2026-12-07)
 
 
